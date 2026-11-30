@@ -6,6 +6,9 @@
   year: 2026
   selected: false
   badge: "Accepted"
+  rankings:
+    - "JCR-Q1"
+    - "SCI-Q1 Top"
 
 - id: battery-mformer
   short: BM
