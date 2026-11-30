@@ -144,7 +144,7 @@ redirect_from:
 
   <section class="academic-card academic-card--compact">
     <h2 class="section-heading">Selected Publications <a href="{{ '/publications/' | relative_url }}">View all</a></h2>
-    <p>An asterisk (*) denotes equal contribution; a hash (#) denotes a corresponding author.</p>
+    <p>An asterisk (<sup>*</sup>) denotes equal contribution; a hash (<sup>#</sup>) denotes a corresponding author.</p>
     <div class="publication-list">
       {% for publication in site.data.publications %}
         {% if publication.selected %}

@@ -8,7 +8,7 @@ author_profile: false
 <main class="academic-shell">
   <header class="academic-card page-hero">
     <h1>Publications</h1>
-    <p>Research on battery intelligence, degradation forecasting, materials informatics, and graph learning. An asterisk (*) denotes equal contribution; a hash (#) denotes a corresponding author.</p>
+    <p>Research on battery intelligence, degradation forecasting, materials informatics, and graph learning. An asterisk (<sup>*</sup>) denotes equal contribution; a hash (<sup>#</sup>) denotes a corresponding author.</p>
   </header>
 
   <section class="academic-card academic-card--compact">

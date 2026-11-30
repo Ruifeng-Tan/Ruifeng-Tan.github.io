@@ -30,7 +30,7 @@
       {% if publication.badge %}<span class="publication-badge">{{ publication.badge }}</span>{% endif %}
     </div>
     <h3>{{ publication.title }}</h3>
-    <p class="publication-card__authors">{{ publication.authors }}</p>
+    <p class="publication-card__authors">{{ publication.authors | replace: '*', '<sup>*</sup>' | replace: '#', '<sup>#</sup>' }}</p>
     <div class="publication-card__links">
       {% for link in publication.links %}
         <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
