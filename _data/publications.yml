@@ -1,7 +1,16 @@
+- id: electric-flight-degradation
+  short: EFD
+  title: "Thermodynamic and Microstructural Signatures of Battery Degradation under Electric Flight Missions"
+  authors: "Chaoyang Zhang*, Heng Yang*, Taolue Zhang*, Haochen Gong, Weixiang Hong, Ziquan Wo, <strong>Ruifeng Tan</strong>, Jie Sun#, Jiaqiang Huang#"
+  venue: "Advanced Energy Materials"
+  year: 2026
+  selected: false
+  badge: "Accepted"
+
 - id: battery-mformer
   short: BM
   title: "BatteryMFormer: Multi-level Learning for Battery Degradation Trajectory Forecasting"
-  authors: "<strong>Ruifeng Tan*</strong>, Jintao Dong*, Weixiang Hong, Jia Li, Jiaqiang Huang, Tong-Yi Zhang"
+  authors: "<strong>Ruifeng Tan*</strong>, Jintao Dong*, Weixiang Hong, Jia Li#, Jiaqiang Huang#, Tong-Yi Zhang#"
   venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
   year: 2026
   image: "/images/publications/battery-mformer.jpg"
@@ -17,7 +26,7 @@
 - id: pbt
   short: PBT
   title: "Pretrained Battery Transformer (PBT): A Foundation Model for Battery Life Prediction"
-  authors: "<strong>Ruifeng Tan</strong>, Weixiang Hong, Jia Li, Jiaqiang Huang, Tong-Yi Zhang"
+  authors: "<strong>Ruifeng Tan</strong>, Weixiang Hong, Jia Li#, Jiaqiang Huang#, Tong-Yi Zhang#"
   venue: "Energy & Environmental Science"
   year: 2026
   image: "/images/publications/TOC.jpg"
@@ -34,7 +43,7 @@
 - id: battery-life
   short: BL
   title: "BatteryLife: A Comprehensive Dataset and Benchmark for Battery Life Prediction"
-  authors: "<strong>Ruifeng Tan*</strong>, Weixiang Hong*, Jiayue Tang, Xibin Lu, Ruijun Ma, Xiang Zheng, Jia Li, Jiaqiang Huang, Tong-Yi Zhang"
+  authors: "<strong>Ruifeng Tan*</strong>, Weixiang Hong*, Jiayue Tang, Xibin Lu, Ruijun Ma, Xiang Zheng, Jia Li#, Jiaqiang Huang#, Tong-Yi Zhang#"
   venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
   year: 2025
   image: "/images/publications/battery-life.png"
@@ -51,7 +60,7 @@
 - id: retired-battery-diagnosis
   short: UFD
   title: "Unlocking Ultrafast Diagnosis of Retired Batteries via Interpretable Machine Learning and Optical Fiber Sensors"
-  authors: "Taolue Zhang*, <strong>Ruifeng Tan*</strong>, Pinxi Zhu, Tong-Yi Zhang, Jiaqiang Huang"
+  authors: "Taolue Zhang*, <strong>Ruifeng Tan*</strong>, Pinxi Zhu, Tong-Yi Zhang#, Jiaqiang Huang#"
   venue: "ACS Energy Letters"
   year: 2025
   image: "/images/publications/retired-battery-diagnosis.jpg"
@@ -69,7 +78,7 @@
 - id: simxrd-4m
   short: XRD
   title: "SimXRD-4M: Big Simulated X-ray Diffraction Data and Crystalline Symmetry Classification Benchmark"
-  authors: "Bin Cao*, Yang Liu*, Zinan Zheng*, <strong>Ruifeng Tan</strong>, Jia Li, Tong-Yi Zhang"
+  authors: "Bin Cao*, Yang Liu*, Zinan Zheng*, <strong>Ruifeng Tan</strong>, Jia Li#, Tong-Yi Zhang#"
   venue: "International Conference on Learning Representations (ICLR)"
   year: 2025
   selected: false
@@ -84,7 +93,7 @@
 - id: magnet
   short: MAG
   title: "Forecasting Battery Degradation Trajectory under Domain Shift with Domain Generalization"
-  authors: "<strong>Ruifeng Tan</strong>, Xibin Lu, Minhao Cheng, Jia Li, Jiaqiang Huang, Tong-Yi Zhang"
+  authors: "<strong>Ruifeng Tan</strong>, Xibin Lu, Minhao Cheng, Jia Li#, Jiaqiang Huang#, Tong-Yi Zhang#"
   venue: "Energy Storage Materials"
   year: 2024
   image: "/images/publications/magnet.jpg"
@@ -101,7 +110,7 @@
 - id: sodium-ion-aging
   short: SIB
   title: "Unravelling Thermal and Enthalpy Evolutions of Commercial Sodium-Ion Cells upon Cycling Ageing via Fiber Optic Sensors"
-  authors: "Jiaqiang Huang, Charles Delacourt, Parth Desai, Charlotte Gervillié-Mouravieff, Laura Albero Blanquer, <strong>Ruifeng Tan</strong>, Jean-Marie Tarascon"
+  authors: "Jiaqiang Huang, Charles Delacourt, Parth Desai, Charlotte Gervillié-Mouravieff, Laura Albero Blanquer, <strong>Ruifeng Tan</strong>, Jean-Marie Tarascon#"
   venue: "Journal of The Electrochemical Society"
   year: 2023
   selected: false
@@ -115,7 +124,7 @@
 - id: pmgnn
   short: GNN
   title: "PMGNN: A Pioneer-Master Graph Neural Network for Graph Classification"
-  authors: "<strong>Ruifeng Tan</strong>, Yuanyuan Zhu"
+  authors: "<strong>Ruifeng Tan</strong>, Yuanyuan Zhu#"
   venue: "International Joint Conference on Neural Networks (IJCNN)"
   year: 2022
   selected: false

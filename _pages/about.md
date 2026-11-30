@@ -123,6 +123,7 @@ redirect_from:
   <section class="academic-card academic-card--compact">
     <h2 class="section-heading">News</h2>
     <ol class="news-list">
+      <li class="news-item"><time class="news-date">Nov. 2026</time><p>One paper entitled "Thermodynamic and Microstructural Signatures of Battery Degradation under Electric Flight Missions" was accepted by <em>Advanced Energy Materials</em>.</p></li>
       <li class="news-item"><time class="news-date">Sep. 2026</time><p>Joined HKUST as a postdoctoral fellow in <a href="https://seng.hkust.edu.hk/about/people/faculty/tianlong-zhang" target="_blank" rel="noopener">Prof. Tianlong Zhang</a>'s group.</p></li>
       <li class="news-item"><time class="news-date">Sep. 2026</time><p>PBT was accepted for publication in <em>Energy &amp; Environmental Science</em>.</p></li>
       <li class="news-item"><time class="news-date">Jul. 2026</time><p>Successfully passed my PhD defense.</p></li>
@@ -143,6 +144,7 @@ redirect_from:
 
   <section class="academic-card academic-card--compact">
     <h2 class="section-heading">Selected Publications <a href="{{ '/publications/' | relative_url }}">View all</a></h2>
+    <p>An asterisk (*) denotes equal contribution; a hash (#) denotes a corresponding author.</p>
     <div class="publication-list">
       {% for publication in site.data.publications %}
         {% if publication.selected %}
