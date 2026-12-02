@@ -10,7 +10,7 @@ redirect_from:
 
 <main class="academic-shell">
   <section class="academic-card profile-card" aria-labelledby="profile-title">
-    <img class="profile-photo" src="{{ '/images/prof_pic.jpg' | relative_url }}" alt="Portrait of Ruifeng Tan">
+    <img class="profile-photo" src="{{ '/images/prof_pic.png' | relative_url }}" alt="Portrait of Ruifeng Tan">
 
     <h1 id="profile-title">Ruifeng Tan</h1>
     <p class="profile-role"><i class="fas fa-seedling" aria-hidden="true"></i> Postdoctoral Fellow, The Hong Kong University of Science and Technology</p>

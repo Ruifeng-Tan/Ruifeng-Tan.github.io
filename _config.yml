@@ -21,7 +21,7 @@ repository               : "Ruifeng-Tan/Ruifeng-Tan.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "prof_pic.jpg"
+  avatar           : "prof_pic.png"
   name             : "Ruifeng Tan"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Fellow at HKUST"
