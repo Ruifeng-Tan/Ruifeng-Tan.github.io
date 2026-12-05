@@ -99,6 +99,12 @@ redirect_from:
         <ul class="award-list">
           <li class="award-item">
             <div class="award-row">
+              <span><strong>Best Oral Presentation Award</strong>, MAE Day, HKUST</span>
+              <span class="award-year">2026</span>
+            </div>
+          </li>
+          <li class="award-item">
+            <div class="award-row">
               <span><strong>High-Level Academic Presentation</strong>, China Materials Conference (CMC)</span>
               <span class="award-year">2026</span>
             </div>
